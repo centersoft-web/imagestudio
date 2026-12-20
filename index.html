@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="manifest" href="./manifest.json">
+<link rel="manifest" href="/imagestudio/manifest.json">
 <meta name="theme-color" content="#060b1a">
 <meta name="description"
       content="Ferramenta para conversão e redimensionamento em massa de imagens, com processamento privado direto no navegador.">  
@@ -907,8 +907,8 @@ document.addEventListener('DOMContentLoaded', async () => {
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/sw.js", {
-      scope: "/"
+    navigator.serviceWorker.register("/imagestudio/sw.js", {
+      scope: "/imagestudio/"
     })
     .then(() => {
       console.log("Service Worker registrado com sucesso!");
